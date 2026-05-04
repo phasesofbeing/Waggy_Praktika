@@ -1,0 +1,20 @@
+{
+    "images": [
+        "/img/gallery1.jpg",
+        "/img/gallery2.png",
+        "/img/gallery3.png",
+        "/img/gallery4.jpg",
+        "/img/gallery5.jpg",
+        "/img/gallery6.png"
+    ],
+    "foodImages": [
+        "/img/product1.png",
+        "/img/product2.png",
+        "/img/product3.png",
+        "/img/product4.png",
+        "/img/product5.png",
+        "/img/product6.png",
+        "/img/product7.png",
+        "/img/product8.png"
+    ]
+}
